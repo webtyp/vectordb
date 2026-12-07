@@ -18,7 +18,3 @@ func initQuota() {
 		st.Call("persist")
 	}
 }
-
-func estimateQuotaBytes() int64 {
-	return 0
-}

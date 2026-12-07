@@ -3,7 +3,3 @@
 package vectordb
 
 func initQuota() {}
-
-func estimateQuotaBytes() int64 {
-	return 0
-}

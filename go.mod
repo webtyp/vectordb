@@ -3,13 +3,13 @@ module webtyp.com/vectordb
 go 1.26.8
 
 require (
-	webtyp.com/context v0.0.23
-	webtyp.com/embed v0.4.0
-	webtyp.com/fmt v1.0.2
-	webtyp.com/indexdb v0.7.15
-	webtyp.com/model v0.2.23
-	webtyp.com/storage v0.2.3
-	webtyp.com/vector v0.1.1
+	webtyp.com/context v0.0.25
+	webtyp.com/embed v0.4.2
+	webtyp.com/fmt v1.0.5
+	webtyp.com/indexdb v0.7.21
+	webtyp.com/model v0.2.30
+	webtyp.com/storage v0.2.9
+	webtyp.com/vector v0.1.3
 )
 
 require (
