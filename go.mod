@@ -7,8 +7,8 @@ require (
 	webtyp.com/embed v0.4.2
 	webtyp.com/fmt v1.0.5
 	webtyp.com/indexdb v0.7.27
-	webtyp.com/model v0.2.35
-	webtyp.com/storage v0.2.14
+	webtyp.com/model v0.2.36
+	webtyp.com/storage v0.2.16
 	webtyp.com/vector v0.1.3
 )
 
