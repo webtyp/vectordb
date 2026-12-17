@@ -45,8 +45,6 @@ func New(ctx *context.Context, cfg Config) (*Store, error) {
 		cfg.ShardSize = 1024
 	}
 
-	initQuota()
-
 	dim := cfg.Embedder.Dim()
 	modelID := cfg.Embedder.ID()
 
@@ -54,6 +52,7 @@ func New(ctx *context.Context, cfg Config) (*Store, error) {
 	qIdx := storage.Query{
 		Action:     storage.ActionReadOne,
 		Table:      IndexModel.Name,
+		Columns:    storage.Columns(IndexModel.Fields),
 		Conditions: []storage.Condition{storage.Eq("id", "index")},
 	}
 	pIdx, err := cfg.Conn.Compile(qIdx, &indexRecord{})
@@ -103,6 +102,7 @@ func New(ctx *context.Context, cfg Config) (*Store, error) {
 	qShards := storage.Query{
 		Action:  storage.ActionReadAll,
 		Table:   ShardModel.Name,
+		Columns: storage.Columns(ShardModel.Fields),
 		OrderBy: []storage.Order{storage.Asc("id")},
 	}
 	pShards, err := cfg.Conn.Compile(qShards, &shardRecord{})
@@ -144,6 +144,7 @@ func New(ctx *context.Context, cfg Config) (*Store, error) {
 	qDocs := storage.Query{
 		Action:  storage.ActionReadAll,
 		Table:   DocModel.Name,
+		Columns: storage.Columns(DocModel.Fields),
 		OrderBy: []storage.Order{storage.Asc("shard"), storage.Asc("slot")},
 	}
 	pDocs, err := cfg.Conn.Compile(qDocs, &docRecord{})

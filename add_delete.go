@@ -182,6 +182,7 @@ func (s *Store) Add(ctx *context.Context, docs ...Doc) ([]string, error) {
 		qReadShard := storage.Query{
 			Action:     storage.ActionReadOne,
 			Table:      ShardModel.Name,
+			Columns:    storage.Columns(ShardModel.Fields),
 			Conditions: []storage.Condition{storage.Eq("id", st.id)},
 		}
 		pRead, err := s.cfg.Conn.Compile(qReadShard, &sr)

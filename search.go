@@ -109,6 +109,7 @@ func (s *Store) Search(ctx *context.Context, q Query) ([]Match, error) {
 		qDoc := storage.Query{
 			Action:     storage.ActionReadOne,
 			Table:      DocModel.Name,
+			Columns:    storage.Columns(DocModel.Fields),
 			Conditions: []storage.Condition{storage.Eq("id", h.id)},
 		}
 		pDoc, err := s.cfg.Conn.Compile(qDoc, &docRecord{})
