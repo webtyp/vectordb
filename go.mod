@@ -13,6 +13,7 @@ require (
 )
 
 require (
-	webtyp.com/await v0.1.2 // indirect
+	webtyp.com/await v0.1.3 // indirect
+	webtyp.com/js v0.1.14 // indirect
 	webtyp.com/jsvalue v0.1.6 // indirect
 )
