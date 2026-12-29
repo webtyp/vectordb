@@ -7,7 +7,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	indexdb "webtyp.com/indexdb/frontend"
+	indexdb "webtyp.com/indexdb"
 	"webtyp.com/storage"
 	"webtyp.com/vectordb"
 )
