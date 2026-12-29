@@ -6,9 +6,9 @@ require (
 	webtyp.com/context v0.0.25
 	webtyp.com/embed v0.4.2
 	webtyp.com/fmt v1.0.5
-	webtyp.com/indexdb v0.7.31
-	webtyp.com/model v0.2.38
-	webtyp.com/storage v0.2.17
+	webtyp.com/indexdb v0.7.33
+	webtyp.com/model v0.3.0
+	webtyp.com/storage v0.2.18
 	webtyp.com/vector v0.1.3
 )
 
