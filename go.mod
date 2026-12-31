@@ -9,7 +9,7 @@ require (
 	webtyp.com/indexdb v0.7.38
 	webtyp.com/model v0.3.3
 	webtyp.com/storage v0.3.2
-	webtyp.com/vector v0.1.3
+	webtyp.com/vector v0.1.4
 )
 
 require (
